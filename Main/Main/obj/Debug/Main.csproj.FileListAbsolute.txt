@@ -1,0 +1,10 @@
+D:\C#labs\1lab3ver\Main\Main\bin\Debug\Main.exe.config
+D:\C#labs\1lab3ver\Main\Main\bin\Debug\Main.exe
+D:\C#labs\1lab3ver\Main\Main\bin\Debug\Main.pdb
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.csproj.AssemblyReference.cache
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.Properties.Resources.resources
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.csproj.GenerateResource.cache
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.csproj.CoreCompileInputs.cache
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.exe
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.pdb
+D:\C#labs\1lab3ver\Main\Main\obj\Debug\Main.exe.config
